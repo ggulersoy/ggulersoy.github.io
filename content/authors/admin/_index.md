@@ -41,8 +41,6 @@ profiles:
   - icon: at-symbol
     url: 'mailto:gurcan.gulersoy@kcl.ac.uk'
     label: E-mail Me
-  - icon: brands/x
-    url: https://x.com/GurcanGulersoy
   #- icon: brands/instagram
   #  url: https://www.instagram.com/
   #- icon: brands/github
