@@ -22,7 +22,7 @@ authors:
 tags: []
 
 # Is this a featured talk? (true/false)
-featured: false
+featured: true
 
 image:
   alt_text: "Gürcan Zeren Gülersoy presenting at UKNDE 2026, in front of a slide previewing the paper's results on input reallocation."
