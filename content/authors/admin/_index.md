@@ -91,6 +91,14 @@ education:
     date_end: 2014-06-01
     summary: ''
 work:
+  - position: Graduate Teaching Assistant
+    company_name: King's College London, King's Business School
+    company_url: https://www.kcl.ac.uk/business
+    company_logo: kcl.png
+    date_start: 2026-09-01
+    date_end: ''
+    summary: |
+      Teaching seminars for the undergraduate courses “Principles of Economics”, “Economics for Business”, and “Empirical Perspectives in Development Economics”, and for the master’s course “International Economics”.
   - position: Economic Consultant
     company_name: OECD
     company_url: https://www.oecd.org/en.html

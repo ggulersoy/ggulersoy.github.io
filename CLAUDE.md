@@ -456,3 +456,10 @@ Audit finding: the theme's `page_links.html` **already** renders PDF / Slides / 
 **Still open on talks (needs the user):** *Tier B* — `url_slides`/`url_video` for BoE and Işık (local PDFs work too, the theme picks up page-folder resources). *Tier C* — **an abstract for the BoE talk** (the only one without one, which is why that page reads thin; a `# TODO:` marks the spot in its front matter) and a short `.Content` body for MNB and Işık, which render empty below the metadata.
 
 **Note:** `assets/media/icons/custom/zoom-svgrepo-com.svg` is now unreferenced (kept deliberately, in case a future live event needs it).
+
+---
+
+## Recent changes (2026-12-07 session)
+
+- **CV:** `static/uploads/resume.pdf` replaced with the December 2026 build (its `/Title` is now set at source: "Gürcan Zeren Gülersoy — Curriculum Vitae", so the PDF-title gotcha above no longer needs a manual patch). New top `work:` entry: **Graduate Teaching Assistant, King's Business School** (`kcl.png`; start month assumed September 2026 — the PDF says only "2026").
+- **New talk `content/event/uknde-2026/`** (UKNDE Annual Meeting, Sussex, 5 Dec 2026; Parallel Session 1). Not featured. **Event photo pattern:** `featured.jpg` is the lead photo; extra photos sit in the page bundle and are embedded in the body under a `## Photos` heading as plain markdown images (`![alt](file.jpg)`). The vendor `render-image.html` hook resolves bundle files, makes webp srcsets and click-to-zoom, so no gallery shortcode is needed. Alt text only (no title), so no figcaption.
