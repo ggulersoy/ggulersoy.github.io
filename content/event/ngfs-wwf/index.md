@@ -23,7 +23,7 @@ authors:
 tags: []
 
 # Is this a featured talk? (true/false)
-featured: true
+featured: false
 
 image:
   alt_text: "NGFS–WWF webinar series 'Save the Dates' poster listing four sessions on nature-related financial risks for central banks."
